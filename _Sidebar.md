@@ -1,1 +1,1 @@
-Not sure what something (that we said) means go here and we'll explain it.
+Not sure what something (that we said) means, this Wiki will explain it.
