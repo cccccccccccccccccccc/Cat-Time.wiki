@@ -1,1 +1,1 @@
-[Go to all pages](https://github.com/cccccccccccccccccccc/Cat-Time/wiki/all_pages)
+[Go to all pages](https://github.com/cccccccccccccccccccc/Cat-Time/wiki/all-pages)
